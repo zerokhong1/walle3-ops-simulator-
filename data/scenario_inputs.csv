@@ -1,0 +1,4 @@
+scenario,n_robots,n_operators,task_mean_s,task_std_s,intervention_prob,intervention_mean_s,charge_cycle_tasks,charge_duration_s,daily_arrivals,operator_cost_day,robot_cost_day,manual_cost_day,manual_throughput_day
+current,1,1,180,60,0.25,90,8,900,60,320,80,480,50
+hardened,1,1,140,40,0.12,75,12,720,72,320,80,480,50
+scaled,2,1,140,40,0.12,75,12,720,120,320,80,480,50

@@ -1,0 +1,17 @@
+scenario,hour,sla_pct
+hardened,0,100.0
+hardened,1,100.0
+hardened,2,95.3
+hardened,3,96.6
+hardened,4,97.1
+hardened,5,93.6
+hardened,6,100.0
+hardened,7,100.0
+scaled,0,100.0
+scaled,1,100.0
+scaled,2,100.0
+scaled,3,100.0
+scaled,4,100.0
+scaled,5,100.0
+scaled,6,100.0
+scaled,7,100.0

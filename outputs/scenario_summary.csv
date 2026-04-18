@@ -1,0 +1,4 @@
+scenario,n_robots,n_operators,avg_daily_tasks,avg_daily_success,avg_sla_pct,avg_wait_s,avg_cost_per_success,avg_peak_queue,payback_months,daily_saving_usd
+current,1,1,61.6,52.6,85.8,118.8,10.15,5.5,25.6,80
+hardened,1,1,75.4,71.2,94.5,65.2,7.43,6.7,25.6,80
+scaled,2,1,117.5,117.4,99.9,11.8,6.23,9.5,999.0,0
